@@ -1,0 +1,1 @@
+import{Ac as a,Db as n,Eb as i,Tb as r,ib as o}from"./chunk-TMHIKDE7.js";var f=(()=>{class e{static \u0275fac=function(t){return new(t||e)};static \u0275cmp=o({type:e,selectors:[["feature-battle-ai"]],decls:2,vars:0,template:function(t,p){t&1&&(n(0,"p"),r(1,"BattleAi works!"),i())},dependencies:[a],encapsulation:2})}return e})();export{f as BattleAiComponent};
